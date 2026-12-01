@@ -13,7 +13,6 @@ MUESTRAS = 16 # puntos para medir el largo de la curva
 RAMPA = 0.6 # m al inicio/fin del giro donde el volante se endereza
 # Estados gráficos
 PARADO, AVANZANDO, GIRANDO = 'PARADO', 'AVANZANDO', 'GIRANDO'
-# pendientes: CAMBIANDO_CARRIL
 MOSTRAR_RUTA = False  # tecla T: dibuja la curva del giro
 RADIO = CELL  # radio del arco de giro (1 celda = 2 m)
 
